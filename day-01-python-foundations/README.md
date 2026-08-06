@@ -34,8 +34,12 @@ python exercise-03-file-validator.py
 python exercise-04-customer-cleaner.py
 ```
 ```bash
-python exercise-05-pipeline-health.py
+pyhton exercise-05-pipeline-health.py
 ```
+```bash
+pyhton stretch-access-decision.py
+```
+
 ## What I Learned
 
 I learned how to use Python variables, data types, operators, string methods, f-strings, and conditional statements to solve practical problems. I also learned how to clean user data, calculate percentages, validate file extensions, and classify results based on multiple conditions.
