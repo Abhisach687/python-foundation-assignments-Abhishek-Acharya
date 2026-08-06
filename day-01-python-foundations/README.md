@@ -22,10 +22,10 @@
 Run each file using:
 
 ```bash
-python exercise-01-sales-summary.
+python exercise-01-sales-summary.py
 ```
 ```bash
-python exercise-02-data-quality-checker.
+python exercise-02-data-quality-checker.py
 ```
 ```bash
 python exercise-03-file-validator.py
