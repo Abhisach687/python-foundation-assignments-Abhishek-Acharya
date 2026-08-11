@@ -1,0 +1,2 @@
+2026-08-11 18:47:44,301 - ERROR - Invalid data in row: {'order_id': '2', 'item': 'Mouse', 'qty': 'not_a_number', 'price': '15.00'}
+2026-08-11 18:47:44,302 - ERROR - Negative values in row: {'order_id': '3', 'item': 'Monitor', 'qty': '1', 'price': '-120.00'}
